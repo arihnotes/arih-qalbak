@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>أرح قلبك</title>
+<meta name="theme-color" content="#17110b">
+<meta name="description" content="أرح قلبك — قرآن وأدعية وأحاديث وسيرة وقصص الأنبياء وتفسير، من قناة أرح قلبك على يوتيوب.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="أرح قلبك">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/">
+    <img src="icon-192.png" alt="" class="logo">
+    <span class="brandtxt"><strong>أرح قلبك</strong><small>أدعية · قرآن · أحاديث</small></span>
+  </a>
+  <nav class="topnav">
+    <a href="#/fav" class="navbtn" aria-label="المفضلة" title="المفضلة">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.3s-7.5-4.6-7.5-9.4A4.3 4.3 0 0 1 12 8.3a4.3 4.3 0 0 1 7.5 2.6c0 4.8-7.5 9.4-7.5 9.4Z"/></svg>
+    </a>
+    <a href="#/about" class="navbtn" aria-label="عن التطبيق" title="عن التطبيق">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.2M12 7.9v.2"/></svg>
+    </a>
+  </nav>
+</header>
+
+<div class="searchwrap">
+  <svg class="mag" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 20 20"/></svg>
+  <input id="q" type="search" placeholder="ابحث بكلمة…" autocomplete="off" enterkeyhint="search">
+  <button id="qclear" class="qclear" hidden aria-label="مسح">×</button>
+</div>
+
+<main id="app" aria-live="polite"></main>
+
+<div id="installbar" class="installbar" hidden>
+  <button id="installbtn" type="button">ثبّت التطبيق على الموبايل</button>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
